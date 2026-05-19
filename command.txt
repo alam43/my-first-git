@@ -1,0 +1,8 @@
+git init # aita initilized korar jonno korte hoi
+
+git add . # kono kisu add korte hole and dot diye all everything add kora bujhai
+#
+git commit -m "first git commit"
+git branch -M main
+git remote add origin https://github.com/alam43/my-first-git.git
+git push -u origin main
